@@ -4,8 +4,8 @@ description: "Speed to lead is how fast you respond to an inquiry, and it decide
 slug: "speed-to-lead-contractors"
 keyword: "speed to lead"
 category: "Lead Response"
-date: "2026-06-22"
-updated: "2026-06-22"
+date: "2026-07-03"
+updated: "2026-07-03"
 hero:
   src: "https://images.unsplash.com/photo-1646324554833-f0b6a479fa5d?auto=format&fit=crop&w=1600&q=80"
   alt: "A framer hammering on a new wall frame against a blue sky"
