@@ -4,8 +4,8 @@ description: "Most contractors lose more jobs to missed calls than to any compet
 slug: "jobs-lost-to-missed-calls"
 keyword: "missed calls"
 category: "Lead Response"
-date: "2026-06-22"
-updated: "2026-06-22"
+date: "2026-07-07"
+updated: "2026-07-07"
 hero:
   src: "https://images.unsplash.com/photo-1683372101362-2efc3e75650e?auto=format&fit=crop&w=1600&q=80"
   alt: "A skid-steer working on a home renovation in a back yard"
