@@ -4,8 +4,8 @@ description: "Should contractors use an AI call answering service? How it works,
 slug: "ai-call-answering-service-contractors"
 keyword: "AI call answering service"
 category: "AI Systems"
-date: "2026-06-22"
-updated: "2026-06-22"
+date: "2026-07-10"
+updated: "2026-07-10"
 hero:
   src: "https://images.unsplash.com/photo-1672627170267-fca17bb54156?auto=format&fit=crop&w=1600&q=80"
   alt: "A new home under construction, framed and wrapped"
