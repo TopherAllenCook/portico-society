@@ -4,8 +4,8 @@ description: "How to get more Google reviews for your home service business: ask
 slug: "get-more-google-reviews-contractors"
 keyword: "get more Google reviews"
 category: "Reputation"
-date: "2026-06-22"
-updated: "2026-06-22"
+date: "2026-07-14"
+updated: "2026-07-14"
 hero:
   src: "https://images.unsplash.com/photo-1504149269576-9900c81eb84d?auto=format&fit=crop&w=1600&q=80"
   alt: "Floor joists framed on a residential construction site"
