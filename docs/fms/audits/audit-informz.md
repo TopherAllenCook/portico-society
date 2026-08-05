@@ -246,8 +246,8 @@ The following could not be pulled cleanly in this audit session and need a manua
 - **Annual conference list vs. general list overlap.** How many of the 8,706 active are former Forum attendees, how many are non-attendees? Critical for the event-attendee pipeline campaign.
 - **Renewal cohort sizing.** How many members renew in the next 30/60/90/120 days? Needed before the renewal sequence can be built and segmented.
 
-Raw data files captured this session live in [fms/informz-data/](fms/informz-data/):
-- [messages-per-month.md](fms/informz-data/messages-per-month.md)
-- [subscriber-snapshot.md](fms/informz-data/subscriber-snapshot.md)
-- [subscriber-trends.md](fms/informz-data/subscriber-trends.md)
-- [engagement-trends.md](fms/informz-data/engagement-trends.md)
+Raw data files captured this session live in [../informz-data/](../informz-data/):
+- [messages-per-month.md](../informz-data/messages-per-month.md)
+- [subscriber-snapshot.md](../informz-data/subscriber-snapshot.md)
+- [subscriber-trends.md](../informz-data/subscriber-trends.md)
+- [engagement-trends.md](../informz-data/engagement-trends.md)

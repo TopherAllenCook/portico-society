@@ -29,10 +29,6 @@ next-env.d.ts
 # Playwright MCP browser cache
 .playwright-mcp/
 
-# Business hub: generated snapshots may contain lead PII
-business/snapshots/*.md
-!business/snapshots/README.md
-
 # Workspace screenshots and vault JSON dumps (not part of the codebase)
 /*.png
 /*.json

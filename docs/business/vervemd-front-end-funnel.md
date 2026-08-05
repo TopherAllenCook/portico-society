@@ -1,6 +1,6 @@
 # VerveMD Front-End Funnel (Sabri Suby system, restrained register)
 
-> Built 2026-06-22 via a copywriter → double-checker + stoic → synthesizer → final-QA panel. Grounded in `business/sabri-suby-funnel-playbook.md` and VerveMD's live positioning. Passed final QA with zero hard-rule violations. Three consistency/honesty items to lock before building are at the bottom.
+> Built 2026-06-22 via a copywriter → double-checker + stoic → synthesizer → final-QA panel. Grounded in `docs/business/sabri-suby-funnel-playbook.md` and VerveMD's live positioning. Passed final QA with zero hard-rule violations. Three consistency/honesty items to lock before building are at the bottom.
 
 ICP: skeptical owner of a $1M+ plumbing / HVAC / electrical / roofing business, great at the trade, invisible online, burned by marketing hype. One primary CTA = the free audit. No em/en dashes, no exclamation points, no emojis, no invented numbers, no fabricated results.
 
